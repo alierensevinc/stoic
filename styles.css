@@ -1,0 +1,45 @@
+:root {
+    --bg-primary: #f3f5fb;
+    --bg-surface: #e9ecf6;
+    --text-primary: #151a23;
+    --text-muted: rgba(21, 26, 35, 0.68);
+    --border-subtle: rgba(21, 26, 35, 0.1);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f3f5fb;
+    color: #151a23;
+}
+
+.apple-blur {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: rgba(243, 245, 251, 0.82);
+    border-color: rgba(21, 26, 35, 0.08);
+}
+
+.gradient-text {
+    color: #151a23;
+}
+
+.scroll-blur-target {
+    will-change: filter, opacity, transform;
+    transition: filter 0.12s linear, opacity 0.12s linear, transform 0.12s linear;
+}
+
+.stoic-card {
+    background-color: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(21, 26, 35, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
