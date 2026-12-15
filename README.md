@@ -26,4 +26,5 @@
 - [Landing Page](index.html)
 - [Privacy Policy](privacy-policy.html)
 - [Terms & Conditions](terms-and-conditions.html)
+- [Support](support.html)
 - **Contact**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
