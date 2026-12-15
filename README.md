@@ -1,35 +1,29 @@
-# Stoic — Daily Motivation & Quotes (Official Website)
+# Stoic - Daily Quotes & Wisdom
 
-Official landing page, Privacy Policy, and Terms & Conditions for **Stoic — Daily Motivation & Quotes** on iOS.
+![Stoic](assets/icon.png)
 
-- **App Store:** [Download Stoic on the App Store](https://apps.apple.com/us/app/stoic-motivation-quotes/id6737173970)
-- **Privacy Policy:** `/privacy-policy/`
-- **Terms & Conditions:** `/terms-and-conditions/`
-- **AdMob Verification:** `/app-ads.txt`
+> **Clear your mind with daily Stoic wisdom from Marcus Aurelius, Seneca and Epictetus, personal reflections and calming widgets.**
 
-## Overview
+[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6737173970)
 
-Stoic brings daily wisdom and reflections from Marcus Aurelius, Seneca, Epictetus, and Cleanthes directly to your iPhone:
+## Key Features
 
-- **1,700+ Curated Stoic Quotes**: Morning intentions and evening reflections.
-- **Home & Lock Screen Widgets**: Synchronized Quote of the Day widgets across your iPhone Home Screen and Lock Screen.
-- **Personal Reflections Journal**: Write, search, and revisit your own thoughts on any quote.
-- **Minimalist Design**: Distraction-free interface with Light, Dark, and System themes.
+- **Daily wisdom**: Over 1,680 curated Stoic quotes and morning and evening rituals to anchor your thoughts every day.
+- **Home & Lock Screen widgets**: Synchronized Quote of the Day widgets across your iPhone Home Screen and Lock Screen.
+- **Personal reflections**: Write and revisit your personal notes on any quote in a distraction-free, minimalist journal.
 
-## Repository Structure
+## Screenshots
 
-```text
-├── index.html                  # Main landing page
-├── styles.css                  # Custom theme (#f3f5fb / #151a23) & scroll-blur styles
-├── privacy-policy/index.html   # Clean URL Privacy Policy (/privacy-policy/)
-├── terms-and-conditions/       # Clean URL Terms & Conditions (/terms-and-conditions/)
-├── app-ads.txt                 # AdMob authorized digital sellers declaration
-└── assets/                     # App screenshots, laurel crest header, and favicon
-```
+<p align="center">
+  <img src="assets/screen-1.png" alt="Daily Stoic quote screen" width="23%">
+  <img src="assets/screen-2.png" alt="Personal reflections journal" width="23%">
+  <img src="assets/screen-3.png" alt="Quote widget on the Home Screen" width="23%">
+  <img src="assets/screen-4.png" alt="Quote widget on the Lock Screen" width="23%">
+</p>
 
-## Author
+## Legal & Support
 
-**Ali Eren Sevinç**
-- Email: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
-- LinkedIn: [linkedin.com/in/alierensevinc](https://www.linkedin.com/in/alierensevinc)
-- GitHub: [github.com/alierensevinc](https://github.com/alierensevinc)
+- [Landing Page](index.html)
+- [Privacy Policy](privacy-policy.html)
+- [Terms & Conditions](terms-and-conditions.html)
+- **Contact**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)

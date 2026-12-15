@@ -1,176 +1,151 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stoic — Daily Motivation &amp; Quotes</title>
-    <meta name="description" content="Discover timeless wisdom with daily Stoic quotes, personal reflections, and minimalist iOS Home &amp; Lock Screen widgets.">
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="apple-touch-icon" href="assets/favicon.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <meta name="theme-color" content="#f3f5fb">
+    <title>Stoic - Daily Quotes &amp; Wisdom</title>
+    <meta name="description" content="Daily Stoic wisdom from Marcus Aurelius, Seneca and Epictetus. Over 1,680 curated quotes, personal reflections and Home and Lock Screen widgets.">
+    <meta name="theme-color" content="#F4F6FC">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
     <link rel="canonical" href="https://alierensevinc.github.io/stoic/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Stoic — Daily Motivation &amp; Quotes">
-    <meta property="og:description" content="Discover timeless wisdom with daily Stoic quotes, personal reflections, and minimalist iOS Home &amp; Lock Screen widgets.">
-    <meta property="og:image" content="https://alierensevinc.github.io/stoic/assets/favicon.png">
+    <meta property="og:title" content="Stoic - Daily Quotes &amp; Wisdom">
+    <meta property="og:description" content="Daily Stoic wisdom from Marcus Aurelius, Seneca and Epictetus. Over 1,680 curated quotes, personal reflections and Home and Lock Screen widgets.">
+    <meta property="og:image" content="https://alierensevinc.github.io/stoic/assets/icon.png">
     <meta property="og:url" content="https://alierensevinc.github.io/stoic/">
     <meta name="twitter:card" content="summary">
     <meta name="apple-itunes-app" content="app-id=6737173970">
+    <link rel="preload" href="assets/fonts/Montserrat-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="antialiased bg-[#f3f5fb] text-[#151a23] selection:bg-[#151a23] selection:text-[#f3f5fb]">
+<body>
 
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 top-0 apple-blur border-b">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="./" class="text-lg font-semibold tracking-tight text-[#151a23]">
-                Stoic
-            </a>
-            <a href="https://apps.apple.com/us/app/stoic-motivation-quotes/id6737173970"
-                class="bg-[#151a23] text-[#f3f5fb] px-5 py-2 rounded-full text-xs uppercase tracking-widest font-medium hover:opacity-90 transition-opacity">
-                Download
-            </a>
-        </div>
-    </nav>
-
-    <!-- Hero Section with Scroll-Blur Header -->
-    <header class="relative pt-28 pb-20 px-6 overflow-hidden">
-        <div id="hero-header-bg"
-            class="scroll-blur-target pointer-events-none select-none max-w-3xl mx-auto mb-8 flex justify-center">
-            <img src="assets/header.png" alt="Stoic Laurel Wreath"
-                class="w-full max-w-xl h-48 md:h-60 object-cover rounded-3xl">
-        </div>
-
-        <div class="max-w-3xl mx-auto text-center relative z-10">
-            <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-6 text-[#151a23] leading-tight">
-                Discover Your Inner Strength and Focus Daily
-            </h1>
-            <p class="text-base md:text-xl text-[#151a23]/70 mb-10 max-w-2xl mx-auto leading-relaxed font-normal">
-                Clear your mind with daily Stoic wisdom from Marcus Aurelius, Seneca, and Epictetus, personal reflections, and calming widgets.
-            </p>
-            <div class="flex items-center justify-center">
-                <a href="https://apps.apple.com/us/app/stoic-motivation-quotes/id6737173970"
-                    class="inline-flex flex-col items-center justify-center bg-[#151a23] text-[#f3f5fb] px-8 py-3.5 rounded-2xl transition-transform active:scale-95 hover:opacity-90">
-                    <span class="text-[10px] uppercase tracking-[0.2em] opacity-75 font-medium">Download on the</span>
-                    <span class="text-lg font-semibold tracking-tight leading-tight">App Store</span>
-                </a>
-            </div>
+    <header class="nav">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Stoic</a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="#features">Features</a>
+                <a href="#screenshots">Screenshots</a>
+                <a class="btn" href="https://apps.apple.com/app/id6737173970">Download</a>
+            </nav>
         </div>
     </header>
 
-    <!-- Features Section (Minimalist, typography-only, no icons or emojis) -->
-    <section class="py-20 px-6 border-t border-[#151a23]/10">
-        <div class="max-w-5xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="stoic-card rounded-3xl p-8">
-                    <span class="block text-xs uppercase tracking-[0.2em] text-[#151a23]/50 font-medium mb-3">01</span>
-                    <h3 class="text-xl font-semibold mb-3 text-[#151a23]">Daily Wisdom</h3>
-                    <p class="text-sm text-[#151a23]/70 leading-relaxed">
-                        Over 1,680 curated Stoic quotes and morning &amp; evening rituals to anchor your thoughts every day.
-                    </p>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <span class="eyebrow">Daily Stoic wisdom</span>
+                    <h1>Discover your inner strength and <span>focus daily.</span></h1>
+                    <p class="lead">Clear your mind with daily Stoic wisdom from Marcus Aurelius, Seneca and Epictetus, personal reflections and calming widgets.</p>
+                    <div class="store-row">
+                        <a class="store-badge" href="https://apps.apple.com/app/id6737173970">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="Download on the App Store" width="162" height="54">
+                        </a>
+                        <div class="store-meta">
+                            <span>1,680+ quotes</span>
+                            <span>Home &amp; Lock Screen widgets</span>
+                            <span>Free</span>
+                        </div>
+                    </div>
                 </div>
-
-                <div class="stoic-card rounded-3xl p-8">
-                    <span class="block text-xs uppercase tracking-[0.2em] text-[#151a23]/50 font-medium mb-3">02</span>
-                    <h3 class="text-xl font-semibold mb-3 text-[#151a23]">Home &amp; Lock Screen Widgets</h3>
-                    <p class="text-sm text-[#151a23]/70 leading-relaxed">
-                        Synchronized Quote of the Day widgets across your iPhone Home Screen and Lock Screen.
-                    </p>
-                </div>
-
-                <div class="stoic-card rounded-3xl p-8">
-                    <span class="block text-xs uppercase tracking-[0.2em] text-[#151a23]/50 font-medium mb-3">03</span>
-                    <h3 class="text-xl font-semibold mb-3 text-[#151a23]">Personal Reflections</h3>
-                    <p class="text-sm text-[#151a23]/70 leading-relaxed">
-                        Write and revisit your personal notes on any quote in a distraction-free, minimalist journal.
-                    </p>
+                <div class="hero-phones" aria-hidden="true">
+                    <div class="phone back"><img src="assets/screen-2.png" alt=""></div>
+                    <div class="phone front"><img src="assets/screen-1.png" alt=""></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- App Screenshots Section -->
-    <section class="py-20 overflow-hidden px-6 border-t border-[#151a23]/10">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-2xl md:text-4xl font-bold text-center mb-14 tracking-tight text-[#151a23]">
-                Discover the App
-            </h2>
-            <div class="flex overflow-x-auto space-x-6 pb-10 no-scrollbar snap-x snap-mandatory justify-start px-2">
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/1.PNG" alt="Stoic daily quote screen" loading="lazy"
-                        class="w-full h-auto rounded-3xl shadow-lg border border-[#151a23]/10">
+        <section id="features" class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>A calm daily ritual</h2>
+                    <p>Quotes, reflections and widgets in a distraction-free, minimalist design.</p>
                 </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/2.PNG" alt="Stoic bookmarks list" loading="lazy"
-                        class="w-full h-auto rounded-3xl shadow-lg border border-[#151a23]/10">
-                </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/4.PNG" alt="Stoic widget centered on Home Screen" loading="lazy"
-                        class="w-full h-auto rounded-3xl shadow-lg border border-[#151a23]/10">
-                </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/5.PNG" alt="Stoic Lock Screen widget" loading="lazy"
-                        class="w-full h-auto rounded-3xl shadow-lg border border-[#151a23]/10">
-                </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/6.PNG" alt="Stoic personal reflections journal" loading="lazy"
-                        class="w-full h-auto rounded-3xl shadow-lg border border-[#151a23]/10">
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="py-14 border-t border-[#151a23]/10 px-6">
-        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-            <div class="text-center md:text-left">
-                <span class="block font-bold text-[#151a23] mb-1">Stoic</span>
-                <p class="text-[#151a23]/60 text-xs">&copy; 2026 Ali Eren Sevinç</p>
+                <div class="features">
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+                        <h3>Daily wisdom</h3>
+                        <p>Over 1,680 curated Stoic quotes and morning and evening rituals to anchor your thoughts every day.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div>
+                        <h3>Home &amp; Lock Screen widgets</h3>
+                        <p>Synchronized Quote of the Day widgets across your iPhone Home Screen and Lock Screen.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg></div>
+                        <h3>Personal reflections</h3>
+                        <p>Write and revisit your personal notes on any quote in a distraction-free, minimalist journal.</p>
+                    </article>
+                </div>
+
             </div>
-            <div class="flex space-x-8 text-xs uppercase tracking-wider text-[#151a23]/75">
-                <a href="privacy-policy.html" class="hover:text-[#151a23] transition-colors">Privacy Policy</a>
-                <a href="terms-and-conditions.html" class="hover:text-[#151a23] transition-colors">Terms and Conditions</a>
-                <a href="mailto:sevinc.aeren@gmail.com" class="hover:text-[#151a23] transition-colors">Contact</a>
+        </section>
+
+        <section id="screenshots" class="section gallery-section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Discover the app</h2>
+                    <p>Daily quotes, your journal and widgets.</p>
+                </div>
             </div>
+            <div class="gallery">
+                <figure>
+                    <div class="phone"><img src="assets/screen-1.png" alt="Daily Stoic quote screen" loading="lazy"></div>
+                    <figcaption>Daily quote<small>Wisdom for today</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-2.png" alt="Personal reflections journal" loading="lazy"></div>
+                    <figcaption>Reflections<small>Your notes on every quote</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-3.png" alt="Quote widget on the Home Screen" loading="lazy"></div>
+                    <figcaption>Home Screen widget<small>Quote of the Day</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-4.png" alt="Quote widget on the Lock Screen" loading="lazy"></div>
+                    <figcaption>Lock Screen widget<small>Wisdom at a glance</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-5.png" alt="Bookmarked quotes list" loading="lazy"></div>
+                    <figcaption>Bookmarks<small>Keep the quotes you love</small></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="cta">
+                    <img class="app-icon" src="assets/icon.png" alt="Stoic app icon">
+                    <h2>Start your daily Stoic practice</h2>
+                    <p>Download Stoic for free on iPhone.</p>
+                    <a class="store-badge" href="https://apps.apple.com/app/id6737173970">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="Download on the App Store" width="162" height="54">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Stoic</a>
+            <nav aria-label="Footer">
+                <a href="https://apps.apple.com/app/id6737173970">App Store</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="mailto:sevinc.aeren@gmail.com">Contact</a>
+            </nav>
+            <span>&copy; 2026 Ali Eren Sevinç</span>
         </div>
     </footer>
-
-    <!-- Progressive blur on scroll for header.png -->
-    <script>
-        (function () {
-            var headerBg = document.getElementById('hero-header-bg');
-            var ticking = false;
-
-            function updateScrollBlur() {
-                var scrollY = window.scrollY || window.pageYOffset || 0;
-                var maxScroll = 380;
-                var progress = Math.min(Math.max(scrollY / maxScroll, 0), 1);
-                var blurPx = (progress * 18).toFixed(2);
-                var opacity = (1 - progress * 0.6).toFixed(3);
-                var scale = (1 - progress * 0.04).toFixed(3);
-
-                if (headerBg) {
-                    headerBg.style.filter = 'blur(' + blurPx + 'px)';
-                    headerBg.style.opacity = opacity;
-                    headerBg.style.transform = 'scale(' + scale + ')';
-                }
-                ticking = false;
-            }
-
-            window.addEventListener('scroll', function () {
-                if (!ticking) {
-                    window.requestAnimationFrame(updateScrollBlur);
-                    ticking = true;
-                }
-            }, { passive: true });
-        })();
-    </script>
 
 </body>
 
